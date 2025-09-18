@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Sepak Bola 2 Pemain</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Game Sepak Bola 2 Pemain</h1>
+            <div class="score-board">
+                <div class="score">
+                    <span class="player1-label">Player 1</span>
+                    <span id="player1-score">0</span>
+                    <span> - </span>
+                    <span id="player2-score">0</span>
+                    <span class="player2-label">Player 2</span>
+                </div>
+            </div>
+            <div class="controls">
+                <div class="control-info">
+                    <strong>Player 1:</strong> menggunakan wasd
+                    <strong>Player 2:</strong> menggunakan arrow keys
+                </div>
+            </div>
+            <div class="timer">
+                <span>Waktu: </span>
+                <span id="game-timer">30</span>
+                <span> detik</span>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+        <div class="leaderboard">
+            <h3>Top Leaderboard</h3>
+            <div id="leaderboard-list"></div>
+            <button id="reset-leaderboard">Reset Leaderboard</button>
+        </div>
+
+        <div class="game-controls">
+            <button id="restart-game">Restart Game</button>
+            <button id="pause-game">Pause/Resume</button>
+        </div>
+    </div>
+
+     <audio id="bg" src="/Indonesian_Soccer/music/SpotiDown.App - ID - Indonesia - Indonesia Raya - Lagu Kebangsaan _Instrumental_ - Orkestra Internasional.mp3" loop preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
